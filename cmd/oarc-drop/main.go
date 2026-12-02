@@ -39,7 +39,7 @@ func main() {
 			AccessKey: os.Getenv("S3_ACCESS_KEY"),
 			SecretKey: os.Getenv("S3_SECRET_KEY"),
 			Bucket:    envOr("S3_BUCKET", "aurora"),
-			PublicURL: envOr("S3_PUBLIC_URL", "https://img.arcueidblog.top"),
+			PublicURL: envOr("S3_PUBLIC_URL", "https://img.arcueidlwl.com"),
 		})
 		if err != nil {
 			log.Fatalf("[oarc-drop] init s3 client: %v", err)
@@ -121,6 +121,6 @@ func envOr(key, fallback string) string {
 
 func defaultHeaderLinks() []server.HeaderLink {
 	return []server.HeaderLink{
-		{Label: "博客", URL: "https://arcueidblog.top"},
+		{Label: "博客", URL: "https://arcueidlwl.com"},
 	}
 }

@@ -131,7 +131,7 @@ onMounted(() => {
       <!-- Ticket Top Header -->
       <header class="ticket-top">
         <a
-          href="https://arcueidblog.top"
+          href="https://arcueidlwl.com"
           target="_blank"
           rel="noopener noreferrer"
           class="t-brand"

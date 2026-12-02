@@ -17,7 +17,7 @@ services:
       WEB_DIR: "/app/web/dist"
       S3_ENDPOINT: "http://minio:9000"
       S3_BUCKET: "aurora"
-      S3_PUBLIC_URL: "https://img.arcueidblog.top"
+      S3_PUBLIC_URL: "https://img.arcueidlwl.com"
       S3_ACCESS_KEY: "${S3_ACCESS_KEY}"
       S3_SECRET_KEY: "${S3_SECRET_KEY}"
       SILO_DROP_PREFIX: "drop/"
@@ -25,7 +25,7 @@ services:
       RCLONE_CONFIG: "/etc/oarc-drop/rclone.conf"
       AURORA_API_BASE: "http://backend:8080"
       REQUIRE_CF_ACCESS: "true"
-      PUBLIC_BASE_URL: "https://drop.arcueidblog.top"
+      PUBLIC_BASE_URL: "https://drop.arcueidlwl.com"
     volumes:
       - ./data:/data
       - ./secrets:/etc/oarc-drop
